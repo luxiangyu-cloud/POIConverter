@@ -1,0 +1,536 @@
+[
+    {
+        "payload.component": "VdaSessionMgrTS",
+        "payload.code": "ICA_ESTABLISH_FAILED",
+        "payload.message": "ICA Stack failed to accept the incoming ICA connection and did not complete the ICA handshake",
+        "count": 61812061
+    },
+    {
+        "payload.component": "CGS-ICASN",
+        "payload.code": "CGS-ICASN_ERR_00007",
+        "payload.message": "CWA Closed the Connection",
+        "count": 12060331
+    },
+    {
+        "payload.component": "VdaICAStack",
+        "payload.code": "CGP_SR_SUSPEND_RESUME_FAILED_TIMEOUT",
+        "payload.message": "Network interruption was not resolved due to timing out, session reliability failed to resume the connection",
+        "count": 8898437
+    },
+    {
+        "payload.component": "CGS-ICASN",
+        "payload.code": "CGS-ICASN_ERR_00003",
+        "payload.message": "Authentication Ticket Validation Failure",
+        "count": 5173180
+    },
+    {
+        "payload.component": "NGSConnector",
+        "payload.code": "NGSConn_ERR_00001",
+        "payload.message": "Application Launch Validation Failed",
+        "count": 3962108
+    },
+    {
+        "payload.component": "CGS-ICASN",
+        "payload.code": "CGS-ICASN_ERR_00009",
+        "payload.message": "VDA to NGS connection establishment failure (Rendezvous)",
+        "count": 3464093
+    },
+    {
+        "payload.component": "CGS-ICASN",
+        "payload.code": "CGS-ICASN_ERR_00008",
+        "payload.message": "Backend Closed the Connection",
+        "count": 3323441
+    },
+    {
+        "payload.component": "VdaICAStack",
+        "payload.code": "CGP_SR_SUSPEND_RESUME_FAILED",
+        "payload.message": "Network interruption was not resolved due to an unforeseen error, session reliability failed to resume the connection",
+        "count": 2195388
+    },
+    {
+        "payload.component": "VdaSessionMgrWS",
+        "payload.code": "ICA_ESTABLISH_FAILED",
+        "payload.message": "ICA Stack failed to accept the incoming ICA connection and did not complete the ICA handshake",
+        "count": 1927765
+    },
+    {
+        "payload.component": "CWA_WFCRun",
+        "payload.code": "SessionManager.Launch.EngineLoadFailed",
+        "payload.message": "ICA engine load VD failed",
+        "count": 1592621
+    },
+    {
+        "payload.component": "CWA_WFCRun",
+        "payload.code": "SessionManager.Launch.LogonFailed",
+        "payload.message": "Session disconnected without completing login.",
+        "count": 1522409
+    },
+    {
+        "payload.component": "XenDesktop.Broker",
+        "payload.code": "brk.validate.ticket.failure.general",
+        "payload.message": "Failed to validate ticket for launch",
+        "count": 1466594
+    },
+    {
+        "payload.component": "XenDesktop.BrokerAgent",
+        "payload.code": "bka.ticketing.validate.failure.general",
+        "payload.message": "General failure validating ticket with broker",
+        "count": 1413350
+    },
+    {
+        "payload.component": "XenDesktop.Broker",
+        "payload.code": "brk.resolve.machine.failure.general",
+        "payload.message": "Failed to enumerate or resolve machine",
+        "count": 1225369
+    },
+    {
+        "payload.component": "CGP",
+        "payload.code": "Transport.Connect.Start",
+        "payload.message": "Starting SSL connection.",
+        "count": 1193536
+    },
+    {
+        "payload.component": "XenDesktop.BrokerAgent",
+        "payload.code": "bka.hdx.validate.failure.ticket_not_found",
+        "payload.message": "Validate connection ticket not found",
+        "count": 1153630
+    },
+    {
+        "payload.component": "VdaSessionMgrTS",
+        "payload.code": "VALIDATE_TICKETING_FAILED",
+        "payload.message": "Broker failed to validate an incoming ICA connection request from the VDA due to a ticketing issue",
+        "count": 1130443
+    },
+    {
+        "payload.component": "CGP",
+        "payload.code": "Transport.Connect.Fail",
+        "payload.message": "Failed to connect, error: 10065.",
+        "count": 629725
+    },
+    {
+        "payload.component": "XenDesktop.BrokerAgent",
+        "payload.code": "bka.hdx.prepare.failure.general",
+        "payload.message": "HDX Prepare failure",
+        "count": 588622
+    },
+    {
+        "payload.component": "CWA_WFCRun",
+        "payload.code": "SessionManager.Launch.ConnectionFailed",
+        "payload.message": "Engine terminated before connecting.",
+        "count": 576425
+    },
+    {
+        "payload.component": "VdaSessionMgrWS",
+        "payload.code": "PREPARE_FAILED",
+        "payload.message": "VDA failed to process the request to prepare for an incoming ICA connection or reconnection",
+        "count": 506991
+    },
+    {
+        "payload.component": "CGP",
+        "payload.code": "Transport.Connect.Fail",
+        "payload.message": "Failed to connect, error: 10049.",
+        "count": 479369
+    },
+    {
+        "payload.component": "WSUI",
+        "payload.code": "WSUI_Resource_Launch_Failed",
+        "payload.message": "Resource launch failed",
+        "count": 460753
+    },
+    {
+        "payload.component": "CGP",
+        "payload.code": "Transport.Connect.NoCGP_Fail",
+        "payload.message": "Failed to connect (CGP disabled)",
+        "count": 447449
+    },
+    {
+        "payload.component": "CGP",
+        "payload.code": "Transport.Connect.FallbackFail",
+        "payload.message": "Failed to connect, tried ICA fallback.",
+        "count": 432088
+    },
+    {
+        "payload.component": "VdaICAStack",
+        "payload.code": "RENDEZVOUS_CONNECT_FAILED_TCP",
+        "payload.message": "An outbound Rendezvous transport connection attempt via TCP failed",
+        "count": 360059
+    },
+    {
+        "payload.component": "CGP",
+        "payload.code": "Transport.Connect.Fail",
+        "payload.message": "Failed to connect, error: 1000040.",
+        "count": 326512
+    },
+    {
+        "payload.component": "VdaSessionMgrWS",
+        "payload.code": "ESTABLISH_SESSION_FAILED",
+        "payload.message": "VDA failed to create a new session for the incoming ICA connection or reconnect to an existing session",
+        "count": 308532
+    },
+    {
+        "payload.component": "VdaICAStack",
+        "payload.code": "RENDEZVOUS_CONNECT_FAILED_DTLS",
+        "payload.message": "An outbound Rendezvous transport connection attempt failed due to secure transport handshake failing over DTLS",
+        "count": 296852
+    },
+    {
+        "payload.component": "CWA_Native",
+        "payload.code": "CWA-ICADOWNLOAD_ERR_00005",
+        "payload.message": "No workstations are available for this request.",
+        "count": 233533
+    },
+    {
+        "payload.component": "NGSConnector",
+        "payload.code": "NGSConn_ERR_00003",
+        "payload.message": "Connecting to VDA Failed",
+        "count": 221330
+    },
+    {
+        "payload.component": "WSP",
+        "payload.code": "StoreLaunchIcaEndpoint.LaunchFailed",
+        "payload.message": "Launch failed with error code: NoMoreActiveSessions ---- Exception: SessionLimitExceededException Message: Session Limit Exceeded ---- Exception: TransactionStatusException Message: ActiveSessionLimitReached",
+        "count": 183667
+    },
+    {
+        "payload.component": "WSP",
+        "payload.code": "BrokerGetAddressCall.BrokerError",
+        "payload.message": "Broker returned failure from GetAddressCall ---- Exception: TransactionStatusException Message: ActiveSessionLimitReached",
+        "count": 183437
+    },
+    {
+        "payload.component": "CWA_MAC_POST",
+        "payload.code": "Session.Launch.ConnectionFailed",
+        "payload.message": "Engine terminated.",
+        "count": 183188
+    },
+    {
+        "payload.component": "XaxdProxy",
+        "payload.code": "XDPXY_ERR_00001",
+        "payload.message": "There was an error connecting from the XaxdProxy to the destination component",
+        "count": 182481
+    },
+    {
+        "payload.component": "NGSConnector",
+        "payload.code": "NGSConn_ERR_00008",
+        "payload.message": "Application Launch through Rendezvous Failed",
+        "count": 177299
+    },
+    {
+        "payload.component": "XenDesktop.Broker",
+        "payload.code": "brk.prepare.session.failure.host_unreachable",
+        "payload.message": "Failed to communicate with the machine, unreachable.",
+        "count": 133780
+    },
+    {
+        "payload.component": "CGP",
+        "payload.code": "Transport.Connect.Fail",
+        "payload.message": "Failed to connect, error: 1100002.",
+        "count": 104588
+    },
+    {
+        "payload.component": "CGP",
+        "payload.code": "Transport.Connect.Fail",
+        "payload.message": "Failed to connect, error: 1100001.",
+        "count": 101962
+    },
+    {
+        "payload.component": "CWA_Native",
+        "payload.code": "CWA-ICADOWNLOAD_ERR_00001",
+        "payload.message": "Unable to connect to store due to no response.",
+        "count": 99583
+    },
+    {
+        "payload.component": "CWA_Native",
+        "payload.code": "CWA-ICADOWNLOAD_ERR_00009",
+        "payload.message": "Maximum session limit reached.",
+        "count": 85200
+    },
+    {
+        "payload.component": "XaxdProxy",
+        "payload.code": "XDPXY_ERR_00002",
+        "payload.message": "The connection timed out waiting for a response",
+        "count": 79754
+    },
+    {
+        "payload.component": "CWA_WFCRun",
+        "payload.code": "SessionManager.LeaseResolution.Failed",
+        "payload.message": "Unable to attempt lease launch.",
+        "count": 79346
+    },
+    {
+        "payload.component": "VdaSessionMgrWS",
+        "payload.code": "PREPARE_FAILED",
+        "payload.message": "VDA failed to process the request to prepare for an incoming ICA connection or reconnection - System.Runtime.InteropServices.COMException (0x8000900E): StartListener Failed at Citrix.Portica.BrokerAgentFacade.PrepareForConnectionBase(PROTOCOL_TYPE ProtocolType, Guid SessionKey, Int32 IsReconnect, UInt32 Timeout, String ClientIpAddress, IP_ADDRESS_TYPE ClientIpAddressType, ProtocolUdpPortDetails& udpPortDetails, Boolean IsV2) at Citrix.Portica.BrokerAgentFacade.PrepareForConnection5(PROTOCOL_TYPE ProtocolType, Guid SessionKey, Int32 IsReconnect, UInt32 Timeout, String ClientIpAddress, IP_ADDRESS_TYPE ClientIpAddressType, String transactionId, String& VdaAuthInfo, UInt32& rendezvousEnabled, ProtocolUdpPortDetails& udpPortDetails)",
+        "count": 61663
+    },
+    {
+        "payload.component": "CGP",
+        "payload.code": "Transport.Connect.Fail",
+        "payload.message": "Failed to connect, error: 1100000.",
+        "count": 53777
+    },
+    {
+        "payload.component": "CWA_WFCRun",
+        "payload.code": "SessionManager.Launch.Cancelled",
+        "payload.message": "Engine connection canceled by user.",
+        "count": 51939
+    },
+    {
+        "payload.component": "CGP",
+        "payload.code": "Transport.Connect.Fail",
+        "payload.message": "CGP Connection failed: Invalid STA ticket.",
+        "count": 51891
+    },
+    {
+        "payload.component": "GPCSE",
+        "payload.code": "EVALUATION_FAILED",
+        "payload.message": "Processing of group policy failed for reason 0x80070020",
+        "count": 46855
+    },
+    {
+        "payload.component": "VdaSessionMgrWS",
+        "payload.code": "RENDEZVOUSCONNECTIONREQ_FAILED_PROXYCONFIG",
+        "payload.message": "VDA failed to request the ICA Stack to start an outbound Rendezvous connection due to a proxy configuration error",
+        "count": 46476
+    },
+    {
+        "payload.component": "CGP",
+        "payload.code": "Transport.Connect.CGPError",
+        "payload.message": "CGP disconnect, error: 10050, CGP error: 17.",
+        "count": 44428
+    },
+    {
+        "payload.component": "CWA_WFCRun",
+        "payload.code": "SessionManager.clxmtp.SoftDeny_Implicit",
+        "payload.message": "Engine CLXMTP connection failed (soft deny).",
+        "count": 42650
+    },
+    {
+        "payload.component": "CWA_WFCRun",
+        "payload.code": "SessionManager.Launch.EngineLoadFailed",
+        "payload.message": "[Error 1021: Invalid handle]",
+        "count": 42069
+    },
+    {
+        "payload.component": "VdaSessionMgrWS",
+        "payload.code": "ESTABLISH_SESSION_FAILED",
+        "payload.message": "ICA CONNECTION - Session Checkpoint: Failed to initialize graphics",
+        "count": 39857
+    },
+    {
+        "payload.component": "VdaSessionMgrWS",
+        "payload.code": "ESTABLISH_SESSION_FAILED",
+        "payload.message": "ICA CONNECTION - Session could not be initialized",
+        "count": 39854
+    },
+    {
+        "payload.component": "VdaSessionMgrWS",
+        "payload.code": "ESTABLISH_SESSION_FAILED",
+        "payload.message": "ICA CONNECTION - Session Checkpoint: error creating session",
+        "count": 39822
+    },
+    {
+        "payload.component": "CWA_Native",
+        "payload.code": "CWA-ICADOWNLOAD_ERR_00002",
+        "payload.message": "User has cancelled the session launch.",
+        "count": 39447
+    },
+    {
+        "payload.component": "CGP",
+        "payload.code": "Transport.Connect.Fail",
+        "payload.message": "Failed to connect, error: 10013.",
+        "count": 38381
+    },
+    {
+        "payload.component": "CGP",
+        "payload.code": "Transport.Connect.Fail",
+        "payload.message": "Failed to connect, error: 1000004.",
+        "count": 34473
+    },
+    {
+        "payload.component": "NGSConnector",
+        "payload.code": "NGSConn_ERR_00007",
+        "payload.message": "Connecting to Gateway Service PoP Failed",
+        "count": 34345
+    },
+    {
+        "payload.component": "VdaICAStack",
+        "payload.code": "RENDEZVOUS_CONNECT_FAILED_CGP",
+        "payload.message": "An outbound Rendezvous transport connection attempt failed due to a CGP error or CGP configuration issue",
+        "count": 32074
+    },
+    {
+        "payload.component": "XenDesktop.Broker",
+        "payload.code": "brk.poweron.forlaunch.queued.failure.general",
+        "payload.message": "Queueing power on for launch failed",
+        "count": 29387
+    },
+    {
+        "payload.component": "CGP",
+        "payload.code": "Transport.Connect.CGPError",
+        "payload.message": "CGP disconnect, error: 10054, CGP error: 17.",
+        "count": 28578
+    },
+    {
+        "payload.component": "VdaSessionMgrWS",
+        "payload.code": "ESTABLISH_SESSION_FAILED",
+        "payload.message": "ICA CONNECTION - Session Checkpoint: failed to initialize client data",
+        "count": 28389
+    },
+    {
+        "payload.component": "VdaSessionMgrWS",
+        "payload.code": "VALIDATE_FAILED",
+        "payload.message": "Broker failed to validate an incoming ICA connection request from the VDA",
+        "count": 24137
+    },
+    {
+        "payload.component": "CWA_iOS_POST",
+        "payload.code": "Session.Launch.ConnectionFailed",
+        "payload.message": "Engine terminated before connecting.",
+        "count": 23162
+    },
+    {
+        "payload.component": "CGP",
+        "payload.code": "Transport.Connect.Fail",
+        "payload.message": "Failed to connect.",
+        "count": 20439
+    },
+    {
+        "payload.component": "CGS-ICASN",
+        "payload.code": "CGS-ICASN_ERR_00002",
+        "payload.message": "Authentication Ticket Validation Failure",
+        "count": 20300
+    },
+    {
+        "payload.component": "CGP",
+        "payload.code": "Transport.Connect.NoCGP_Fail",
+        "payload.message": "Failed to connect (CGP disabled).",
+        "count": 16425
+    },
+    {
+        "payload.component": "CGS-ICASN",
+        "payload.code": "CGS-ICASN_ERR_00026",
+        "payload.message": "CLXMTP No connector available",
+        "count": 15610
+    },
+    {
+        "payload.component": "WSP",
+        "payload.code": "BrokerGetAddressCall.BrokerError",
+        "payload.message": "Broker returned failure from GetAddressCall ---- Exception: TransactionStatusException Message: CharlotteAppHostUnreachable",
+        "count": 15552
+    },
+    {
+        "payload.component": "VdaSessionMgrTS",
+        "payload.code": "RENDEZVOUSCONNECTIONREQ_FAILED_PROXYCONFIG",
+        "payload.message": "VDA failed to request the ICA Stack to start an outbound Rendezvous connection due to a proxy configuration error",
+        "count": 15409
+    },
+    {
+        "payload.component": "WSP",
+        "payload.code": "StoreLaunchIcaEndpoint.LaunchFailed",
+        "payload.message": "Launch failed with error code: GeneralAppLaunchError ---- Exception: SourceIOException Message: Source IO Exception ---- Exception: TransactionStatusException Message: CharlotteAppHostUnreachable",
+        "count": 15345
+    },
+    {
+        "payload.component": "CWA_WFCRun",
+        "payload.code": "SessionManager.Launch.Failed",
+        "payload.message": "Session ends to the failure.",
+        "count": 15287
+    },
+    {
+        "payload.component": "WSP",
+        "payload.code": "BrokerGetAddressCall.ServiceConnectionError",
+        "payload.message": "Unable to obtain address information of VDA due to error with the connection to all CVAD brokers in farm ad366384-06c7-43cf-b487-c63a00b25558 ---- Exception: SourceUnavailableException Message: All the Citrix XML Services configured for farm ad366384-06c7-43cf-b487-c63a00b25558 failed to respond to this XML Service transaction. ---- Exception: TransactionStatusException Message: CharlotteErrorUnspecified Warnings: Error : Unspecified error contacting the CVAD broker ---- Exception: TransactionStatusException Message: CharlotteErrorUnspecified",
+        "count": 14884
+    },
+    {
+        "payload.component": "WSP",
+        "payload.code": "StoreLaunchIcaEndpoint.LaunchFailed",
+        "payload.message": "Launch failed with error code: GeneralAppLaunchError ---- Exception: SourceUnavailableException Message: All the Citrix XML Services configured for farm ad366384-06c7-43cf-b487-c63a00b25558 failed to respond to this XML Service transaction. ---- Exception: TransactionStatusException Message: CharlotteErrorUnspecified",
+        "count": 14882
+    },
+    {
+        "payload.component": "WSP",
+        "payload.code": "StoreLaunchIcaEndpoint.ResourceNotFound",
+        "payload.message": "Launch failed as resource could not be found",
+        "count": 14612
+    },
+    {
+        "payload.component": "CGP",
+        "payload.code": "Transport.Connect.CGPError",
+        "payload.message": "CGP disconnect, error: 10053, CGP error: 17.",
+        "count": 14219
+    },
+    {
+        "payload.component": "XaxdProxy",
+        "payload.code": "XDPXY_ERR_00003",
+        "payload.message": "XaxdProxy encountered a SOAP fault",
+        "count": 13670
+    },
+    {
+        "payload.component": "CGP",
+        "payload.code": "Transport.Connect.Fail",
+        "payload.message": "Failed to connect with CGP",
+        "count": 13641
+    },
+    {
+        "payload.component": "CGP",
+        "payload.code": "Transport.Connect.Fail",
+        "payload.message": "Failed to connect, error: 1000061.",
+        "count": 12697
+    },
+    {
+        "payload.component": "CGP",
+        "payload.code": "Transport.Connect.Fail",
+        "payload.message": "Failed to connect, error: 10060.",
+        "count": 11994
+    },
+    {
+        "payload.component": "CGP",
+        "payload.code": "Transport.Connect.CGPError",
+        "payload.message": "CGP disconnect, error: 10050, CGP error: 2.",
+        "count": 11614
+    },
+    {
+        "payload.component": "XenDesktop.Broker",
+        "payload.code": "brk.validate.ticket.failure.session_limit",
+        "payload.message": "Session validation rejected due to session limit reached.",
+        "count": 10591
+    },
+    {
+        "payload.component": "CWA_Native",
+        "payload.code": "CWA-ICADOWNLOAD_ERR_00008",
+        "payload.message": "The requested workstation is under maintenance and is unavailable for use.",
+        "count": 10424
+    },
+    {
+        "payload.component": "CWA_MAC_POST",
+        "payload.code": "Session.clxmtp.SoftDeny_Implicit",
+        "payload.message": "Engine CLXMTP connection failed (implicit soft deny).",
+        "count": 9736
+    },
+    {
+        "payload.component": "VdaSessionMgrTS",
+        "payload.code": "PREPARE_RECONNECT_REJECTED",
+        "payload.message": "VDA rejected a request to prepare for an incoming ICA reconnection due to an invalid session key",
+        "count": 9449
+    },
+    {
+        "payload.component": "CGP",
+        "payload.code": "Transport.Connect.Fail",
+        "payload.message": "Failed to connect, error: 1000059.",
+        "count": 8355
+    },
+    {
+        "payload.component": "CWA_WFCRun",
+        "payload.code": "SessionManager.Launch.EngineLoadFailed",
+        "payload.message": "(no error text available)",
+        "count": 7467
+    },
+    {
+        "payload.component": "WSP",
+        "payload.code": "BrokerGetAddressCall.BrokerError",
+        "payload.message": "Broker returned failure from GetAddressCall ---- Exception: TransactionStatusException Message: NoAvailableWorkstation(,DesktopGroup_TSVDA1)",
+        "count": 7133
+    }
+]
